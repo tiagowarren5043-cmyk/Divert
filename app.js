@@ -108,7 +108,7 @@ function setupShared() {
     <div class="header-inner">
       
 <a class="brand" href="./index.html" aria-label="Divert home">
-    <img src="./images/divert-logo.png" alt="Divert">
+    <img src="./divert-logo.png" alt="Divert">
 </a>
 
       <a href="./checkout.html?address=edit" class="header-address">${icon('pin')}<span><small>Delivering to</small>${escapeHTML(address)} ⌄</span></a>
