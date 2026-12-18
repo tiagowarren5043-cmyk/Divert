@@ -1,0 +1,45 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Location menu · Divert</title>
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./java/app.js"></script>
+</head>
+
+<body data-page="menu">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main" class="container narrow">
+    <a class="back-link" href="./index.html">‹ &nbsp; Back to discover</a>
+    <div class="menu-banner"><img id="store-image" alt="Fresh food from this location"><span class="badge">Community
+        favourite</span></div>
+    <div class="section-heading store-heading">
+      <div>
+        <h1 id="store-name">Fresh Bites Market</h1>
+        <p>Surprise bags · Groceries · Freshly prepared food</p>
+        <div id="store-details" class="store-details"></div>
+      </div>
+      <a class="button button-outline" href="./checkout.html">View bag <span data-cart-count>0</span> · <span
+          data-cart-total>$0.00</span></a>
+    </div>
+    <div class="menu-layout">
+      <section aria-label="Available food">
+        <div id="menu-filters" class="chips"></div>
+        <div id="menu-list" class="menu-list"></div>
+      </section>
+      <aside class="info-card"><span data-icon="leaf"></span>
+        <h2>A little surprise.<br>A lot of good.</h2>
+        <p>We rescue delicious surplus food, so what's inside may change each day. Always fresh, always great value.</p>
+        <hr>
+        <h3>Have an allergy?</h3>
+        <p>Check the allergen details at checkout and contact the store before ordering if you're unsure.</p>
+      </aside>
+    </div>
+    <p class="status" id="menu-status" role="status" hidden></p>
+  </main>
+  <nav id="bottom-nav" aria-label="Mobile navigation"></nav>
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Checkout · Divert</title>
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./java/app.js"></script>
+</head>
+
+<body data-page="checkout">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main" class="container checkout-container">
+    <a class="back-link" href="./index.html">‹ &nbsp; Keep exploring</a>
+    <h1>Your next good meal.</h1>
+    <p class="page-description">A few details, then you're good to go.</p>
+    <div class="checkout-layout">
+      <div class="stack">
+        <section class="panel">
+          <h2>Your bag <span class="muted small">(<span data-cart-count>0</span> items)</span></h2>
+          <div id="cart-items"></div>
+        </section>
+        <section class="panel">
+          <h2>Getting it to you</h2>
+          <div class="delivery-options"><button class="button" data-delivery="Delivery"
+              aria-pressed="true">Delivery</button><button class="button" data-delivery="Pickup"
+              aria-pressed="false">Pickup</button></div>
+          <div class="address-heading">
+            <h3 id="address-title">Delivery address</h3><button id="edit-address" class="text-button">Change</button>
+          </div>
+          <p id="delivery-address"></p>
+          <form id="address-form" hidden><label>Delivery address<input id="address-input" required maxlength="200"
+                autocomplete="street-address"></label><button class="button button-outline" type="submit">Save
+              address</button></form>
+          <p id="delivery-estimate" class="green small"></p>
+        </section>
+      </div>
+      <aside class="stack">
+        <section class="panel">
+          <h2>Order summary</h2>
+          <dl class="totals">
+            <div>
+              <dt>Subtotal</dt>
+              <dd id="subtotal">$0.00</dd>
+            </div>
+            <div class="green">
+              <dt>Welcome discount (15%)</dt>
+              <dd id="discount">-$0.00</dd>
+            </div>
+            <div>
+              <dt id="fee-label">Delivery fee</dt>
+              <dd id="fee">$0.00</dd>
+            </div>
+            <div class="grand-total">
+              <dt>Total</dt>
+              <dd id="total">$0.00</dd>
+            </div>
+          </dl>
+          <button id="place-order" class="button button-blue full-width">Place demo order →</button>
+          <p class="small muted center">This is a demo checkout.<br>No payment is collected or delivery arranged.</p>
+          <p id="checkout-status" class="status" role="status" hidden></p>
+        </section>
+        <details class="allergen-card">
+          <summary>Allergen information</summary>
+          <p>Your order may contain gluten, dairy, eggs, nuts or sesame.</p>
+          <div id="allergen-list"></div>
+          <p>Prepared in a shared kitchen. Contact the store about severe allergies.</p>
+        </details>
+      </aside>
+    </div>
+  </main>
+  <nav id="bottom-nav" aria-label="Mobile navigation"></nav>
+</body>
+
+</html>

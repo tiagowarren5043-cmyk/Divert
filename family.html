@@ -1,0 +1,107 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Family · Divert</title>
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./java/app.js"></script>
+</head>
+
+<body data-page="family">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main" class="container narrow">
+    <section class="family-hero">
+      <p class="eyebrow"><span data-icon="family"></span> THE DIVERT FAMILY</p>
+      <h1>Good food brings us together.</h1>
+      <p>Meet your food-loving neighbours, share your favourite finds, and discover a little more good with family.</p>
+    </section>
+    <div class="family-tabs" role="tablist" aria-label="Family sections"><button class="button" id="tab-community"
+        role="tab" aria-selected="true" aria-controls="community">Community</button><button class="button"
+        id="tab-membership" role="tab" aria-selected="false" aria-controls="membership"
+        tabindex="-1">Membership</button></div>
+    <button id="recommend-toggle" class="recommend-banner" aria-expanded="false" aria-controls="recommend"><span
+        data-icon="pin"></span><span><strong>Recommend a place</strong><span>Know a great local spot? Suggest our next
+          partner.</span></span><span aria-hidden="true">→</span></button>
+    <p id="family-status" class="status" role="status" hidden></p>
+    <section id="community" role="tabpanel" aria-labelledby="tab-community">
+      <div class="section-heading">
+        <div>
+          <h2>From our neighbourhood</h2>
+          <p>Illustrative reviews, plus your private local contributions.</p>
+          <p id="review-average" class="green"></p>
+        </div><label class="small">Filter by place<select id="review-filter">
+            <option>All places</option>
+          </select></label>
+      </div>
+      <div class="community-layout">
+        <div id="review-list" class="stack"></div>
+        <form id="review-form" class="info-card">
+          <h2>Share a good find</h2>
+          <p>Try the review form. Your review stays private on this device.</p>
+          <label>Display name<input name="author" required maxlength="50" placeholder="e.g. Alex M."></label>
+          <label>Place<select name="shop" id="review-shop"></select></label>
+          <label>Your rating<select name="rating">
+              <option value="5">5 stars</option>
+              <option value="4">4 stars</option>
+              <option value="3">3 stars</option>
+              <option value="2">2 stars</option>
+              <option value="1">1 star</option>
+            </select></label>
+          <label>Your experience<textarea name="text" required maxlength="600" rows="4"
+              placeholder="What made your meal a good find?"></textarea></label>
+          <button class="button button-blue full-width" type="submit">Save local review</button>
+        </form>
+      </div>
+    </section>
+    <section id="membership" role="tabpanel" aria-labelledby="tab-membership" hidden>
+      <div class="membership-card">
+        <p class="eyebrow green">A little more family</p>
+        <h2>More good in every bite.</h2>
+        <p>A first look at Divert family: thoughtful perks for people who love local food and a little less waste.</p>
+        <button id="membership-toggle" class="button button-blue" aria-pressed="false">Try the membership
+          preview</button>
+        <p class="small">Free demo. No subscription, payment, or checkout benefits are activated.</p>
+      </div>
+      <div id="benefit-list" class="benefit-grid"></div>
+    </section>
+    <section id="recommend" role="region" aria-labelledby="recommend-toggle" hidden>
+      <div class="info-card recommend-intro"><span data-icon="pin"></span>
+        <h2>Who should join the family?</h2>
+        <p>That bakery around the corner? Your favourite lunch spot? Recommend a local business you'd love to see
+          partner with Divert and help good food find a new home.</p>
+      </div>
+      <div class="recommend-layout">
+        <form id="recommend-form" class="panel">
+          <h2>Recommend a place</h2>
+          <label>Business name<input name="name" required maxlength="100"
+              placeholder="e.g. Maple Street Bakery"></label>
+          <label>Neighbourhood or address<input name="location" required maxlength="160"
+              placeholder="Street, neighbourhood and city"></label>
+          <label>Type of business<select name="category">
+              <option>Restaurant</option>
+              <option>Bakery</option>
+              <option>Café</option>
+              <option>Grocery store</option>
+              <option>Produce market</option>
+              <option>Other food business</option>
+            </select></label>
+          <label>Why would they be a great partner?<textarea name="reason" required maxlength="600" rows="4"
+              placeholder="Tell us what you love about this place…"></textarea></label>
+          <button class="button button-blue full-width" type="submit">Save recommendation →</button>
+          <p class="small muted">Demo only: saved privately in this browser, not sent to Divert. Recommending a business
+            does not make it a partner.</p>
+        </form>
+        <div>
+          <h2>Your recommendations <span id="recommend-count" class="small muted">(0)</span></h2>
+          <p class="page-description">Your local wishlist of future Divert partners.</p>
+          <div id="recommend-list" class="stack"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <nav id="bottom-nav" aria-label="Mobile navigation"></nav>
+</body>
+
+</html>

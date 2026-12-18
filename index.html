@@ -1,0 +1,67 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Great local food. Less waste. Discover Divert.">
+  <title>Discover · Divert</title>
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./java/app.js"></script>
+</head>
+
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main" class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">● &nbsp; Good food. Better purpose.</p>
+        <h1>Good food.<br><span>Less waste.</span></h1>
+        <p>Great meals from your local favourites.<br>A little less cost. A lot more good.</p>
+        <a class="button button-lime" href="#nearby">Find your next good thing <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-photo">
+        <img
+          src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+          alt="Colourful fresh seasonal salad">
+        <div class="food-note"><span data-icon="leaf"></span><span><strong>Too good</strong><br>to go to waste.</span>
+        </div>
+      </div>
+    </section>
+    <section class="offer-banner">
+      <span class="offer-symbol" aria-hidden="true">%</span>
+      <div>
+        <h2>Your first bites are on us. Well, 15% of them.</h2>
+        <p>Enjoy 15% off your first 2 orders. Good food starts here.</p>
+      </div>
+      <span class="offer-code">HELLODIVERT</span>
+    </section>
+    <div class="browse-controls">
+      <div class="chips" id="shop-filters" aria-label="Food categories"></div>
+      <label class="search-box"><span data-icon="search"></span><input id="shop-search" type="search"
+          aria-label="Search food and places" placeholder="Search food, places..."></label>
+    </div>
+    <section id="nearby">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow green">Fresh finds in your neighbourhood</p>
+          <h2>Popular near you</h2>
+        </div>
+        <label class="saved-filter"><input id="saved-only" type="checkbox"> Favourites only</label>
+      </div>
+      <div id="shop-list" class="shop-grid"></div>
+      <p id="shop-empty" class="empty-state" hidden>No matches yet. Try a different category or search.</p>
+    </section>
+    <section class="impact-banner"><span class="impact-icon" data-icon="leaf"></span>
+      <div>
+        <h2>Small choices. A world of difference.</h2>
+        <p>Every rescued meal is one less good thing going to waste.</p>
+      </div><strong>Eat well. Do good. →</strong>
+    </section>
+    <footer class="site-footer"><span>Divert. Good food deserves a second chance.</span><span>Made for your
+        neighbourhood. And our planet.</span></footer>
+  </main>
+  <nav id="bottom-nav" aria-label="Mobile navigation"></nav>
+</body>
+
+</html>

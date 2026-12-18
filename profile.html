@@ -1,0 +1,45 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Your profile · Divert</title>
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./java/app.js"></script>
+</head>
+
+<body data-page="profile">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header id="site-header"></header>
+  <main id="main" class="container auth-layout">
+    <section class="auth-hero"><span data-icon="leaf"></span>
+      <h1>Good food.<br>Great to<br><span>meet you.</span></h1>
+      <p>Join a neighbourhood of good eaters.<br>Save on delicious food. Waste a little less.</p><strong>15% off your
+        first 2 orders</strong>
+    </section>
+    <section class="auth-content">
+      <h2 id="auth-heading">A fresh start.</h2>
+      <p class="small muted">Local preview only. No real account is created.<br>Google and Apple sign-in are not
+        connected.</p>
+      <form id="auth-form">
+        <label id="name-label">Your name<input name="name" required maxlength="50" autocomplete="given-name"
+            placeholder="Alex"></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" required
+            placeholder="you@example.com"></label>
+        <label>Password<input name="password" type="password" autocomplete="new-password" minlength="6" required
+            placeholder="At least 6 characters"></label>
+        <button id="auth-submit" class="button button-blue full-width" type="submit">Sign up for the demo →</button>
+        <p class="center small">Already part of the neighbourhood? <button id="auth-mode" class="text-button"
+            type="button">Sign in</button></p>
+      </form>
+      <div id="profile-summary" hidden>
+        <p id="profile-greeting"></p><a class="button button-blue" href="./index.html">Discover good food</a><button
+          id="sign-out" class="text-button">Sign out of demo</button>
+      </div>
+      <p id="auth-status" role="status" class="status" hidden></p>
+    </section>
+  </main>
+  <nav id="bottom-nav" aria-label="Mobile navigation"></nav>
+</body>
+
+</html>
